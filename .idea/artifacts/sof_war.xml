@@ -1,0 +1,14 @@
+<component name="ArtifactManager">
+  <artifact type="war" name="sof:war">
+    <output-path>$PROJECT_DIR$/target</output-path>
+    <properties id="maven-jee-properties">
+      <options>
+        <module>sof</module>
+        <packaging>war</packaging>
+      </options>
+    </properties>
+    <root id="archive" name="sof-1.0-SNAPSHOT.war">
+      <element id="artifact" artifact-name="sof:war exploded" />
+    </root>
+  </artifact>
+</component>
